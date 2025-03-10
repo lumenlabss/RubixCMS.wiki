@@ -1,4 +1,4 @@
-<h1>RubixCMS Introduction</h1>
+RubixCMS Introduction
 
 RubixCMS est un système de gestion de contenu (CMS) / tableau de bord conçu pour optimiser la gestion des clients et des services d'un hébergeur.Il permet d'administrer les comptes utilisateurs, de gérer les offres d'hébergement, de suivre les paiements et d'automatiser certaines tâches liées à l'infrastructure. Grâce à son interface intuitive, RubixCMS facilite la gestion quotidienne d'un hébergeur en centralisant toutes les informations et les outils essentiels en un seul endroit.
 
